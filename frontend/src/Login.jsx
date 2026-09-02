@@ -10,11 +10,12 @@ function Login() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post('http://localhost:5000/api/register', { 
-        username, 
-        email, 
-        password 
-      });
+      // আগের ht tp://localhost:5000/api/register এর বদলে:
+const res = await axios.post('https://project-o04i.onrender.com/api/register', { 
+  username, 
+  email, 
+  password 
+});
       alert(res.data.message || 'Registration successful!');
     } catch (err) {
       console.error(err);
