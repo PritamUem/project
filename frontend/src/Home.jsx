@@ -53,16 +53,16 @@ function Home() {
             <Link to="/product?category=charger" className="hover:text-blue-400 transition">
               Chargers
             </Link>
-            <Link to="/product?category=charger" className="hover:text-blue-400 transition">
+            <Link to="/food" className="hover:text-blue-400 transition">
               food
             </Link>
-            <Link to="/product?category=charger" className="hover:text-blue-400 transition">
+            <Link to="/books" className="hover:text-blue-400 transition">
               boooks
             </Link>
             <Link to="/product?category=charger" className="hover:text-blue-400 transition">
               fashion
             </Link>
-            <Link to="/product?category=charger" className="hover:text-blue-400 transition">
+            <Link to="/product?category=c" className="hover:text-blue-400 transition">
               furniture
             </Link>
             <Link to="/product?category=charger" className="hover:text-blue-400 transition">
