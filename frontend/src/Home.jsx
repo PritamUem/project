@@ -4,6 +4,9 @@ import protinImg from "./assets/protin.jpg";
 function Home() {
   return (
     <div className="bg-gray-100 min-h-screen">
+
+
+
       {/* Primary Top Navigation */}
       <nav className="bg-gray-900 text-white shadow-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,6 +33,8 @@ function Home() {
         </div>
       </nav>
 
+
+
       {/* Category Sub-Navigation Bar */}
       <nav className="bg-gray-800 text-gray-200 border-t border-gray-700 shadow-inner">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,13 +42,12 @@ function Home() {
             <Link to="/electronics" className="hover:text-blue-400 transition">
               Electronics
             </Link>
-            <Link to="/product?category=phone" className="hover:text-blue-400 transition">
+            <Link to="/Phones" className="hover:text-blue-400 transition">
               Phones
             </Link>
-            <Link to="/product?category=clothes" className="hover:text-blue-400 transition">
-              Clothes
-            </Link>
-            <Link to="/product?category=charger" className="hover:text-blue-400 transition">
+            <Link to="/cloth" className="hover:text-blue-400 transition">Clothes</Link>
+
+            <Link to="/Chargers" className="hover:text-blue-400 transition">
               Chargers
             </Link>
             <Link to="/food" className="hover:text-blue-400 transition">
@@ -64,6 +68,8 @@ function Home() {
           </div>
         </div>
       </nav>
+
+
 
       {/* Hero Banner Section */}
       <div className="relative">

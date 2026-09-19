@@ -11,13 +11,15 @@ import ProductDetail from './ProductDetail';
 // Pages in src/pages/
 import Cart from './pages/Cart';
 import CheckOut from './pages/CheckOut';
-import OrderSucess from './pages/OrderSucess';
+import OrderSucess from './pages/OrderSucess'; // Check spelling matches file name
 import Register from './pages/Register';
 import Electronics from './pages/Electronics';
 import Phones from './pages/Phones';
+import Books from './pages/admin/Books';
 
-// Food is inside pages/admin/
+// Admin Pages
 import Food from './pages/admin/Food';
+import Cloth from './pages/admin/clothes';
 
 function App() {
   return (
@@ -36,6 +38,8 @@ function App() {
         <Route path="/electronics" element={<Electronics />} />
         <Route path="/phones" element={<Phones />} />
         <Route path="/food" element={<Food />} />
+        <Route path="/books" element={<Books />} />
+        <Route path="/cloth" element={<Cloth />} />
 
         {/* Checkout Flow */}
         <Route path="/cart" element={<Cart />} />
